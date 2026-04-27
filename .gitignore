@@ -2,3 +2,9 @@
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Editor backup/swap files
+*~
+*.swp
+*.swo
+.*.un~
